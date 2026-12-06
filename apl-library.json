@@ -1,0 +1,20 @@
+{
+  "name": "semanticscholar",
+  "package": "semanticscholar",
+  "version": "1.0.0",
+  "title": "مكتبة semanticscholar — مكتبة semanticscholar للغة APL للغة APL",
+  "description": "مكتبة semanticscholar للغة APL. كلمات عربية للغة APL تلف حزمة semanticscholar.",
+  "entry": "semanticscholar_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "semanticscholar"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "semanticscholar"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-semanticscholar"
+}
